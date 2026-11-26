@@ -97,8 +97,8 @@ hl.config({
         allow_tearing = false,
         layout = "dwindle",
         col = {
-            active_border = { "rgb(170", 137, "114)" },
-            inactive_border = { "rgb(60", 62, "62)" },
+            active_border = "rgb(AA8972)",
+            inactive_border = "rgb(3C3E3E)",
         },
     },
 })
@@ -479,7 +479,7 @@ hl.window_rule({
     match = {
         class = "^(xwaylandvideobridge)$",
     },
-    opacity = { 0.0, "override" },
+    opacity = "0.0 override",
     no_anim = true,
     no_initial_focus = true,
     max_size = "1 1",
