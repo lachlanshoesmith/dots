@@ -24,6 +24,18 @@
 
 -- See https://wiki.hyprland.org/Configuring/Workspaces/
 
+hl.workspace_rule({ workspace = "1", monitor = "model:DELL S3221QS" })
+
+hl.workspace_rule({ workspace = "2", monitor = "model:DELL S3221QS" })
+
+hl.workspace_rule({ workspace = "4", monitor = "model:DELL S3221QS" })
+
+hl.workspace_rule({ workspace = "5", monitor = "model:DELL S3221QS" })
+
+hl.workspace_rule({ workspace = "9", monitor = "model:DELL S3221QS" })
+
+hl.workspace_rule({ workspace = "10", monitor = "model:DELL S3221QS" })
+
 --############################
 
 --## ENVIRONMENT VARIABLES ###
@@ -62,4 +74,4 @@ hl.bind("switch:on:\"Lid Switch\"", hl.dsp.exec_cmd("hyprctl keyword monitor \"e
 
 hl.bind("switch:off:\"Lid Switch\"", hl.dsp.exec_cmd("hyprctl keyword monitor \"eDP-1, 1920x1080, 0x0, 1\""), { locked = true })
 
-hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("hyprctl keyword monitor HDMI-A-2,1920x1080@60.00,0x0,1,mirror,eDP-1"))
+hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("hyprctl keyword monitor HDMI-A-1,1920x1080@60.00,0x0,1,mirror,eDP-1"))

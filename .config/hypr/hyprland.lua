@@ -9,7 +9,7 @@
 -- source device-specific files
 
 -- source = ~/.config/hypr/device.conf -> requires manual conversion
--- local device = require("device")
+local device = require("device")
 -- TODO: convert ~/.config/hypr/device.conf to .lua and use require()
 
 --source = ~/.config/hypr/monitors.conf -- using shikane now
